@@ -1,0 +1,187 @@
+2026-07-03 13:04:48 | INFO     | Log file: /Users/shlok/Desktop/mosl-automation/scripts/logs/order_run_20260703_130448.log
+2026-07-03 13:04:48 | INFO     | ============================================================
+2026-07-03 13:04:48 | INFO     | Order Placement Automation — Starting
+2026-07-03 13:04:48 | INFO     | CSV file: /Users/shlok/Desktop/mosl-automation/scripts/sample_orders.csv
+2026-07-03 13:04:48 | INFO     | ============================================================
+2026-07-03 13:04:48 | INFO     | Checking API health at http://10.167.208.47:6784/api/v1/health ...
+2026-07-03 13:04:58 | ERROR    | Health check failed: HTTPConnectionPool(host='10.167.208.47', port=6784): Max retries exceeded with url: /api/v1/health (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x109e278c0>, 'Connection to 10.167.208.47 timed out. (connect timeout=10)'))
+2026-07-03 13:04:58 | INFO     | --------------------------------------------------
+2026-07-03 13:04:58 | INFO     | ROW 1: client_id = 1107
+2026-07-03 13:04:58 | DEBUG    | REQUEST  URL: http://10.167.208.47:6784/api/v1/order/place
+2026-07-03 13:04:58 | DEBUG    | REQUEST  HEADERS: {
+  "Content-Type": "application/json",
+  "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWUsImlhdCI6MTUxNjIzOTAyMn0.KMUFsIDTnFmyG3nMiGM6H9FNFUROf3wh7SmqJp-QV30"
+}
+2026-07-03 13:04:58 | DEBUG    | REQUEST  BODY:
+{
+  "extended": {
+    "ip_address": "10.167.210.33",
+    "mac_or_device_id": "00:50:56:98:11:39"
+  },
+  "header": {
+    "channel_id": 1,
+    "client_id": "1107",
+    "number_of_decimals": 2,
+    "source": 69,
+    "timestamp": 0
+  },
+  "order": {
+    "algo_category": 0,
+    "algo_id": 0,
+    "book_type": "L",
+    "buy_or_sell": "B",
+    "client_code": "1107",
+    "disclosed_qty": 0,
+    "exchange_code": 3,
+    "expiry_date": 0,
+    "good_till_date": 0,
+    "instrument_name": "",
+    "order_initiator_id": "1107",
+    "order_life": "D",
+    "order_no": "",
+    "order_qty": 1,
+    "order_type": "M",
+    "pan_number": "",
+    "participant_code": "",
+    "participant_type": " ",
+    "price": 177700,
+    "product_code": 2,
+    "product_flag": " ",
+    "remarks": "NewOrder",
+    "scrip_code": 3045,
+    "series": "EQ",
+    "strike_price": 0,
+    "symbol": "SBIN",
+    "terminal_id": "1107",
+    "total_qty_remaining": 1,
+    "trigger_price": 0,
+    "unique_order_id": "",
+    "user_ref_text": ""
+  },
+  "request_timestamp": 0,
+  "transaction_id": "order-place-row1-20260703130458590245"
+}
+2026-07-03 13:05:28 | ERROR    | Connection error: HTTPConnectionPool(host='10.167.208.47', port=6784): Max retries exceeded with url: /api/v1/order/place (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10a561590>, 'Connection to 10.167.208.47 timed out. (connect timeout=30)'))
+2026-07-03 13:05:28 | ERROR    | ROW 1: ❌ Order placement FAILED
+2026-07-03 13:05:28 | INFO     | --------------------------------------------------
+2026-07-03 13:05:28 | INFO     | ROW 2: client_id = 1108
+2026-07-03 13:05:28 | DEBUG    | REQUEST  URL: http://10.167.208.47:6784/api/v1/order/place
+2026-07-03 13:05:28 | DEBUG    | REQUEST  HEADERS: {
+  "Content-Type": "application/json",
+  "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWUsImlhdCI6MTUxNjIzOTAyMn0.KMUFsIDTnFmyG3nMiGM6H9FNFUROf3wh7SmqJp-QV30"
+}
+2026-07-03 13:05:28 | DEBUG    | REQUEST  BODY:
+{
+  "extended": {
+    "ip_address": "10.167.210.33",
+    "mac_or_device_id": "00:50:56:98:11:39"
+  },
+  "header": {
+    "channel_id": 1,
+    "client_id": "1108",
+    "number_of_decimals": 2,
+    "source": 69,
+    "timestamp": 0
+  },
+  "order": {
+    "algo_category": 0,
+    "algo_id": 0,
+    "book_type": "L",
+    "buy_or_sell": "B",
+    "client_code": "1108",
+    "disclosed_qty": 0,
+    "exchange_code": 3,
+    "expiry_date": 0,
+    "good_till_date": 0,
+    "instrument_name": "",
+    "order_initiator_id": "1108",
+    "order_life": "D",
+    "order_no": "",
+    "order_qty": 1,
+    "order_type": "M",
+    "pan_number": "",
+    "participant_code": "",
+    "participant_type": " ",
+    "price": 177700,
+    "product_code": 2,
+    "product_flag": " ",
+    "remarks": "NewOrder",
+    "scrip_code": 3045,
+    "series": "EQ",
+    "strike_price": 0,
+    "symbol": "SBIN",
+    "terminal_id": "1108",
+    "total_qty_remaining": 1,
+    "trigger_price": 0,
+    "unique_order_id": "",
+    "user_ref_text": ""
+  },
+  "request_timestamp": 0,
+  "transaction_id": "order-place-row2-20260703130528597043"
+}
+2026-07-03 13:05:58 | ERROR    | Connection error: HTTPConnectionPool(host='10.167.208.47', port=6784): Max retries exceeded with url: /api/v1/order/place (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10a5620d0>, 'Connection to 10.167.208.47 timed out. (connect timeout=30)'))
+2026-07-03 13:05:58 | ERROR    | ROW 2: ❌ Order placement FAILED
+2026-07-03 13:05:58 | INFO     | --------------------------------------------------
+2026-07-03 13:05:58 | INFO     | ROW 3: client_id = 1109
+2026-07-03 13:05:58 | DEBUG    | REQUEST  URL: http://10.167.208.47:6784/api/v1/order/place
+2026-07-03 13:05:58 | DEBUG    | REQUEST  HEADERS: {
+  "Content-Type": "application/json",
+  "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWUsImlhdCI6MTUxNjIzOTAyMn0.KMUFsIDTnFmyG3nMiGM6H9FNFUROf3wh7SmqJp-QV30"
+}
+2026-07-03 13:05:58 | DEBUG    | REQUEST  BODY:
+{
+  "extended": {
+    "ip_address": "10.167.210.33",
+    "mac_or_device_id": "00:50:56:98:11:39"
+  },
+  "header": {
+    "channel_id": 1,
+    "client_id": "1109",
+    "number_of_decimals": 2,
+    "source": 69,
+    "timestamp": 0
+  },
+  "order": {
+    "algo_category": 0,
+    "algo_id": 0,
+    "book_type": "L",
+    "buy_or_sell": "B",
+    "client_code": "1109",
+    "disclosed_qty": 0,
+    "exchange_code": 3,
+    "expiry_date": 0,
+    "good_till_date": 0,
+    "instrument_name": "",
+    "order_initiator_id": "1109",
+    "order_life": "D",
+    "order_no": "",
+    "order_qty": 1,
+    "order_type": "M",
+    "pan_number": "",
+    "participant_code": "",
+    "participant_type": " ",
+    "price": 177700,
+    "product_code": 2,
+    "product_flag": " ",
+    "remarks": "NewOrder",
+    "scrip_code": 3045,
+    "series": "EQ",
+    "strike_price": 0,
+    "symbol": "SBIN",
+    "terminal_id": "1109",
+    "total_qty_remaining": 1,
+    "trigger_price": 0,
+    "unique_order_id": "",
+    "user_ref_text": ""
+  },
+  "request_timestamp": 0,
+  "transaction_id": "order-place-row3-20260703130558602465"
+}
+2026-07-03 13:06:28 | ERROR    | Connection error: HTTPConnectionPool(host='10.167.208.47', port=6784): Max retries exceeded with url: /api/v1/order/place (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10a5575c0>, 'Connection to 10.167.208.47 timed out. (connect timeout=30)'))
+2026-07-03 13:06:28 | ERROR    | ROW 3: ❌ Order placement FAILED
+2026-07-03 13:06:28 | INFO     | ============================================================
+2026-07-03 13:06:28 | INFO     | Run Complete — Summary
+2026-07-03 13:06:28 | INFO     |   Total rows processed : 3
+2026-07-03 13:06:28 | INFO     |   Successful           : 0
+2026-07-03 13:06:28 | INFO     |   Failed               : 3
+2026-07-03 13:06:28 | INFO     | ============================================================
